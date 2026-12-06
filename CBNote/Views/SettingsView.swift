@@ -65,7 +65,7 @@ struct SettingsView: View {
                             Text(mode.displayName).tag(mode)
                         }
                     }
-                    Toggle("Disable Text Editor", isOn: $userSettings.disableTextEditor)
+                    Toggle("Disable Text Editing", isOn: $userSettings.disableTextEditor)
                         .tint(.dropblue)
                     Toggle("Show Hidden Files", isOn: $userSettings.showHiddenFiles)
                         .tint(.dropblue)
