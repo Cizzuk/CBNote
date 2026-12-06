@@ -38,6 +38,7 @@ struct ImageView: View {
                 AnyFileItem(url: vm.url)
             }
         }
+        .frame(height: imagePreviewMode == .fixed ? 200 : nil)
         .transition(.opacity)
         .animation(.easeOut(duration: 0.3), value: vm.isLoading)
         .onAppear(perform: vm.loadImage)
@@ -52,6 +53,11 @@ struct ImageView: View {
     }
 
     private func updateMaxHeight() {
+        if imagePreviewMode == .fixed {
+            maxHeight = 200
+            return
+        }
+
         // Calculate max height from screen size
         if let window = UIApplication.shared.connectedScenes.first as? UIWindowScene {
             maxHeight = window.screen.bounds.height * 0.8

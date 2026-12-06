@@ -360,6 +360,16 @@
         }
       }
     },
+    "Fixed" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定"
+          }
+        }
+      }
+    },
     "Flash Auto" : {
       "localizations" : {
         "ja" : {
