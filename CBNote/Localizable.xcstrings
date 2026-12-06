@@ -295,7 +295,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "テキスト編集を無効にする"
+            "value" : "テキストの編集を無効にする"
           }
         }
       }
