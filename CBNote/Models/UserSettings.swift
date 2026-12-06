@@ -19,6 +19,7 @@ class UserSettings: ObservableObject {
         static let remainCameraAfterCapture = "remainCameraAfterCapture"
         static let saveCapturedImageToPhotos = "saveCapturedImageToPhotos"
         static let imagePreviewMode = "imagePreviewMode"
+        static let disableTextEditor = "disableTextEditor"
         static let showHiddenFiles = "showHiddenFiles"
         static let nameFormat = "nameFormat"
         static let searchEngine = "searchEngine"
@@ -89,6 +90,12 @@ class UserSettings: ObservableObject {
     {
         didSet {
             UserDefaults.standard.set(imagePreviewMode.rawValue, forKey: Keys.imagePreviewMode)
+        }
+    }
+
+    @Published var disableTextEditor: Bool = UserDefaults.standard.bool(forKey: Keys.disableTextEditor) {
+        didSet {
+            UserDefaults.standard.set(disableTextEditor, forKey: Keys.disableTextEditor)
         }
     }
 

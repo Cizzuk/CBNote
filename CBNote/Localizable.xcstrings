@@ -290,6 +290,16 @@
         }
       }
     },
+    "Disable Text Editor" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキスト編集を無効にする"
+          }
+        }
+      }
+    },
     "Error" : {
       "localizations" : {
         "ja" : {
