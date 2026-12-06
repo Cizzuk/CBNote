@@ -19,7 +19,7 @@ struct SettingsView: View {
             List {
                 Section {
                     Toggle("Auto Paste from Clipboard", isOn: $userSettings.autoPasteWhenOpening)
-                        .tint(.accent)
+                        .tint(.dropblue)
                     if TrueDevice.isCamControlAvailable {
                         Picker("Camera Control Action", selection: $userSettings.cameraControlAction) {
                             ForEach(OpenAppOption.allCases) { action in
@@ -48,11 +48,11 @@ struct SettingsView: View {
                         }
 
                         Toggle("Remain in Camera After Shooting", isOn: $userSettings.remainCameraAfterCapture)
-                            .tint(.accent)
+                            .tint(.dropblue)
 
                         if TrueDevice.isSaveToPhotosAllowed() {
                             Toggle("Save Captured Image to Photos", isOn: $userSettings.saveCapturedImageToPhotos)
-                                .tint(.accent)
+                                .tint(.dropblue)
                         }
                     } header: {
                         Text("Camera")
@@ -66,7 +66,7 @@ struct SettingsView: View {
                         }
                     }
                     Toggle("Show Hidden Files", isOn: $userSettings.showHiddenFiles)
-                        .tint(.accent)
+                        .tint(.dropblue)
                 } header: {
                     Text("Note List")
                 }
