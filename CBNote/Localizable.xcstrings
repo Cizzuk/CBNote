@@ -430,6 +430,12 @@
         }
       }
     },
+    "Forgejo" : {
+      "shouldTranslate" : false
+    },
+    "GitHub" : {
+      "shouldTranslate" : false
+    },
     "iCloud Drive" : {
       "shouldTranslate" : false
     },
