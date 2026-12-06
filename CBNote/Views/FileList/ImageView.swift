@@ -14,6 +14,8 @@ struct ImageView: View {
     @State private var maxHeight: CGFloat = .infinity
     private var imagePreviewMode: ImagePreviewMode { userSettings.imagePreviewMode }
 
+    private static let heightRestrictValue: CGFloat = 200
+
     init(url: URL) {
         _vm = StateObject(wrappedValue: ImageViewModel(url: url))
     }
@@ -38,7 +40,7 @@ struct ImageView: View {
                 AnyFileItem(url: vm.url)
             }
         }
-        .frame(height: imagePreviewMode == .fixed ? 200 : nil)
+        .frame(height: imagePreviewMode == .fixed ? Self.heightRestrictValue : nil)
         .transition(.opacity)
         .animation(.easeOut(duration: 0.3), value: vm.isLoading)
         .onAppear(perform: vm.loadImage)
@@ -54,19 +56,19 @@ struct ImageView: View {
 
     private func updateMaxHeight() {
         if imagePreviewMode == .fixed {
-            maxHeight = 200
+            maxHeight = Self.heightRestrictValue
             return
         }
 
         // Calculate max height from screen size
         if let window = UIApplication.shared.connectedScenes.first as? UIWindowScene {
             maxHeight = window.screen.bounds.height * 0.8
-            if imagePreviewMode == .small && maxHeight > 200 {
-                maxHeight = 200
+            if imagePreviewMode == .small && maxHeight > Self.heightRestrictValue {
+                maxHeight = Self.heightRestrictValue
             }
         } else {
             if imagePreviewMode == .small {
-                maxHeight = 200
+                maxHeight = Self.heightRestrictValue
             } else {
                 maxHeight = .infinity
             }
