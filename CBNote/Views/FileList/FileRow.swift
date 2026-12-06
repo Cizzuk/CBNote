@@ -25,7 +25,13 @@ struct FileRow: View {
                 .tint(.accent)
                 .navigationLinkIndicatorVisibility(.hidden)
             } else if FileTypes.isEditableText(url) {
-                TextEditView(url: url)
+                if userSettings.disableTextEditor {
+                    Button(action: onPreview) {
+                        TextEditView(url: url)
+                    }
+                } else {
+                    TextEditView(url: url)
+                }
             } else if imagePreviewMode != .off && FileTypes.isPreviewableImage(url) {
                 Button(action: onPreview) {
                     ImageView(url: url)

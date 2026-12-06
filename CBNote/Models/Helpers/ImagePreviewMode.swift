@@ -8,7 +8,7 @@
 import Foundation
 
 enum ImagePreviewMode: String, CaseIterable, Identifiable {
-    case off, small, large
+    case off, fixed, small, large
 
     static var `default`: ImagePreviewMode = .large
     var id: String { self.rawValue }
@@ -17,6 +17,8 @@ enum ImagePreviewMode: String, CaseIterable, Identifiable {
         switch self {
         case .off:
             return "Off"
+        case .fixed:
+            return "Fixed"
         case .small:
             return "Small"
         case .large:
