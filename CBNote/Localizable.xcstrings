@@ -300,6 +300,16 @@
         }
       }
     },
+    "Empty Note" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "空のノート"
+          }
+        }
+      }
+    },
     "Error" : {
       "localizations" : {
         "ja" : {

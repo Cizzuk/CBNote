@@ -27,7 +27,8 @@ struct TextEditView: View {
                     }
                     .font(vm.textFont())
             } else if vm.isFileEditable {
-                Text(vm.text)
+                Text(vm.text.isEmpty ? String(localized: "Empty Note") : vm.text)
+                    .foregroundStyle(Color(uiColor: vm.text.isEmpty ? .placeholderText : .label))
                     .font(vm.textFont())
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, minHeight: 22, alignment: .leading)

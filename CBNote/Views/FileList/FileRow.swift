@@ -29,7 +29,6 @@ struct FileRow: View {
                     Button(action: onPreview) {
                         TextEditView(url: url)
                     }
-                    .buttonStyle(.plain)
                 } else {
                     TextEditView(url: url)
                 }
