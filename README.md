@@ -18,4 +18,4 @@ A simple note app integrated with the file system. You can quickly view and edit
 
 ## License
 
-This application is licensed under the [MIT License](https://github.com/Cizzuk/CBNote/blob/main/LICENSE).
+This application is licensed under the [CC0 1.0 Universal](https://github.com/Cizzuk/CBNote/blob/main/LICENSE).
