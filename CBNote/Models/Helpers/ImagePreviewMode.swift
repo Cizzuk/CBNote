@@ -10,7 +10,7 @@ import Foundation
 enum ImagePreviewMode: String, CaseIterable, Identifiable {
     case off, fixed, small, large
 
-    static var `default`: ImagePreviewMode = .large
+    static var `default`: ImagePreviewMode = .fixed
     var id: String { self.rawValue }
 
     var displayName: LocalizedStringResource {

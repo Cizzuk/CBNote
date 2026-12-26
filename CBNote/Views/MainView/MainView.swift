@@ -119,5 +119,6 @@ struct MainView: View {
         }
         // MARK: - Temporary Screen Curtain
         .temporaryScreenCurtain(isPresented: $vm.showTmpCurtain)
+        .requestDeclaredAgeRangeIfNeeded()
     }
 }
